@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3427-sum-of-variable-length-subarrays](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3427-sum-of-variable-length-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Binary Search
 |  |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shishir0507/LeetcodeDsa/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/Shishir0507/LeetcodeDsa/tree/master/1903-largest-odd-number-in-string) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Shishir0507/LeetcodeDsa/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Shishir0507/LeetcodeDsa/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Shishir0507/LeetcodeDsa/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3870-count-commas-in-range](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3871-count-commas-in-range-ii) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Shishir0507/LeetcodeDsa/tree/master/0451-sort-characters-by-frequency) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Shishir0507/LeetcodeDsa/tree/master/0532-k-diff-pairs-in-an-array) |
 | [2974-minimum-number-game](https://github.com/Shishir0507/LeetcodeDsa/tree/master/2974-minimum-number-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shishir0507/LeetcodeDsa/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Indexed Tree
 |  |
 | ------- |
